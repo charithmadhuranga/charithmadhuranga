@@ -63,6 +63,7 @@ I specialize in developing innovative solutions at the intersection of **AI Agen
 
 | Project | Description |
 | :--- | :--- |
+| **[factoryos](https://github.com/charithmadhuranga/factoryos)** | An industrial edge monitoring and automation platform, with a built-in factory simulator and an ESP32 device simulator.|
 | **[Lumen](https://github.com/charithmadhuranga/Lumen)** | Firmware and a web app, served from the controller itself. Lights, rooms, scenes, floor plans and automations all run locally, with no cloud and no internet needed.|
 | **[ESP-CAM](https://github.com/charithmadhuranga/ESP-CAM)** |A private, local-first security camera firmware for the AI-Thinker ESP32-CAM |
 | **[PTE](https://github.com/charithmadhuranga/PTE)** |Desktop-first, local-first, multimodal environment for people who think, research, invent and build. Preserves what you were thinking — how an idea started, what evidence changed it, what was tried, what failed, and what should happen next. |
